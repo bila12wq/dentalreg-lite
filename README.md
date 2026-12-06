@@ -30,6 +30,7 @@ Pairs: 512 points each, 0.1 mm noise, 70-100% of the target kept, yaw up to 40°
 | ICP | 7.83 | 3.34 | 3.62 | 33% |
 | RegNet (direct regression) | 9.42 | 2.59 | 2.97 | 0% |
 | **RegNet + ICP refinement** | **1.22** | **0.39** | **1.35** | **70%** |
+
 The example figures below are the first test pair of each task, not cherry-picked. The registration example is a partial failure (3.4 mm point error), shown deliberately.
 
 ## Examples
