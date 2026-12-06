@@ -31,6 +31,8 @@ Pairs: 512 points each, 0.1 mm noise, 70-100% of the target kept, yaw up to 40°
 | RegNet (direct regression) | 9.42 | 2.59 | 2.97 | 0% |
 | **RegNet + ICP refinement** | **1.22** | **0.39** | **1.35** | **70%** |
 
+Point error is the mean distance between the source cloud under the predicted and the ground-truth transform.
+
 The example figures below are the first test pair of each task, not cherry-picked. The registration example is a partial failure (3.4 mm point error), shown deliberately.
 
 ## Examples
@@ -43,8 +45,6 @@ Segmentation: left = ground truth, right = prediction (red = tooth, grey = gum).
 
 ![Segmentation example](outputs/seg_example_0.png)
 
-
-Point error is the mean distance between the source cloud under the predicted and the ground-truth transform.
 
 Reading these honestly:
 - RegNet alone is only a coarse initialiser. Its value is giving ICP a start inside the basin of convergence; ICP from identity gets stuck at large rotations.
