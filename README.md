@@ -30,8 +30,18 @@ Pairs: 512 points each, 0.1 mm noise, 70-100% of the target kept, yaw up to 40°
 | ICP | 7.83 | 3.34 | 3.62 | 33% |
 | RegNet (direct regression) | 9.42 | 2.59 | 2.97 | 0% |
 | **RegNet + ICP refinement** | **1.22** | **0.39** | **1.35** | **70%** |
+The example figures below are the first test pair of each task, not cherry-picked. The registration example is a partial failure (3.4 mm point error), shown deliberately.
 
-The example figures in `outputs/` are the first three test pairs, not cherry-picked (the first one is a partial failure, 3.4 mm).
+## Examples
+
+Registration: red = target scan, blue = source before alignment, green = source after RegNet + ICP.
+
+![Registration example](outputs/reg_example_0.png)
+
+Segmentation: left = ground truth, right = prediction (red = tooth, grey = gum).
+
+![Segmentation example](outputs/seg_example_0.png)
+
 
 Point error is the mean distance between the source cloud under the predicted and the ground-truth transform.
 
